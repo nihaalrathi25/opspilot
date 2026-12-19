@@ -1,0 +1,28 @@
+module.exports = {
+  ROLES: ['admin', 'engineer', 'viewer'],
+  ENVIRONMENTS: ['Development', 'Staging', 'Production'],
+  HEALTH_STATUSES: ['Operational', 'Degraded', 'Down', 'Maintenance'],
+  SEVERITIES: ['SEV-1', 'SEV-2', 'SEV-3', 'SEV-4'],
+  INCIDENT_STATUSES: ['Open', 'Investigating', 'Identified', 'Monitoring', 'Resolved', 'Closed'],
+  INCIDENT_SOURCES: ['manual', 'simulation', 'deployment'],
+  DEPLOYMENT_STATUSES: ['Pending', 'Running', 'Successful', 'Failed', 'Rolled Back'],
+  SCENARIOS: ['down', 'high-cpu', 'high-memory', 'slow-response'],
+  EVENT_TYPES: [
+    'incident_created',
+    'engineer_assigned',
+    'severity_changed',
+    'status_changed',
+    'investigation_started',
+    'investigation_note',
+    'resolution_note',
+    'runbook_attached',
+    'runbook_step_completed',
+    'runbook_step_reopened',
+    'service_recovered',
+    'deployment_linked',
+    'deployment_rolled_back',
+    'incident_resolved',
+  ],
+  // Notes users may add by hand via POST /api/incidents/:id/events
+  MANUAL_EVENT_TYPES: ['investigation_note', 'resolution_note'],
+};
